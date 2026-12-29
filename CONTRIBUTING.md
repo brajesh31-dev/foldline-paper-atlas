@@ -1,0 +1,2 @@
+# Contributing
+Keep the atlas an original virtual geometric experiment. Do not add physical paper folding or fabrication instructions, copied patterns, construction data or proprietary visuals. Preserve exact half-plane clipping, independent oracle and actual SVG assertions. Keep native controls, text receipts, explicit boundaries and original art. Run model and hosted-style browser checks before proposing changes. No release or license authority implied.
