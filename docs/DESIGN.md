@@ -1,0 +1,4 @@
+# Editorial visual identity
+Warm ivory, slate-blue and lilac transparent layers with ochre dashed outlines evoke geometric paper graphics, without physical paper claims. Four original independent SVG compositions are calculated from fabricated polygons; the cover and mark are distinct. Editorial headers, generous spacing and compact labels set the fictional atlas mood.
+The bench uses actual SVG polygon points in a common square, the original outline, stationary layer, selected original outline and reflected colored layer. Exact per-vertex table, area receipts and text legend convey meaning without color alone. At narrow widths the panel and table stack, avoiding hidden overflow.
+The official OFFSET Editorial listing informed broad editorial hierarchy only. No copied layout, text, code, sources, fonts or assets.
