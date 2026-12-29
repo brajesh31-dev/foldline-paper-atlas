@@ -1,0 +1,2 @@
+# Security
+Only allowlisted plate/crease and bounded side selectors enter the synthetic model. SVG attributes derive from numeric polygon coordinates, and text uses textContent. No accounts, secrets, external runtime requests, personal data, uploads or persistence. Report reproducible concerns through repository security reporting if available or minimal issue with affected commit/browser/synthetic settings, without secrets. Pinned tooling and scoped workflow permissions used; no exhaustive security claim.
