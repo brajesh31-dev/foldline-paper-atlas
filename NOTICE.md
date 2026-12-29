@@ -1,0 +1,2 @@
+# Original work and limits
+Foldline Paper Atlas is fictional. Independent source, geometric SVG art and editorial narrative were created for this project. Official Framer OFFSET Editorial listing informed broad hierarchy only. No proprietary exact layout, source, text, fonts or assets copied. No paper production, physical folding, fabrication, clients, transactions, audio, license grant, release or package publication.
