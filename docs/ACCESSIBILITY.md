@@ -1,0 +1,3 @@
+# Accessibility
+Semantic header, nav, main, footer, unique H1 and skip link. Native select/buttons retain platform keyboard semantics, draft status uses a status region. SVG has descriptive accessible name and the table contains both selected and reflected points; area receipts and explanatory text supply independent information from color overlays. Column headers and caption describe the table.
+The comparative diagram and receipt adapt to narrow widths, and reduced motion disables smooth scrolling. Actual hosted browser fixtures exercise native controls, touch-capable contexts, geometry and overflow at four widths and both motion preferences. Additional assistive technology review is needed for comprehensive conformance.
